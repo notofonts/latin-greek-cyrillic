@@ -6698,10 +6698,6 @@ value = "Noto is a trademark of Google LLC.";
 {
 key = vendorID;
 value = GOOG;
-},
-{
-key = versionString;
-value = "Version 2.014";
 }
 );
 settings = {
@@ -6812,5 +6808,5 @@ tH = "75";
 GSDontShowVersionAlert = 1;
 };
 versionMajor = 2;
-versionMinor = 14;
+versionMinor = 15;
 }
