@@ -1,5 +1,5 @@
 {
-.appVersion = "3337";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -5198,8 +5198,6 @@ stemValues = (
 79,
 88
 );
-userData = {
-};
 },
 {
 axesValues = (
@@ -5292,8 +5290,6 @@ stemValues = (
 158,
 191
 );
-userData = {
-};
 },
 {
 axesValues = (
@@ -5386,8 +5382,6 @@ stemValues = (
 25,
 26
 );
-userData = {
-};
 },
 {
 axesValues = (
@@ -5480,8 +5474,6 @@ stemValues = (
 72,
 80
 );
-userData = {
-};
 },
 {
 axesValues = (
@@ -5574,8 +5566,6 @@ stemValues = (
 146,
 167
 );
-userData = {
-};
 }
 );
 instances = (
