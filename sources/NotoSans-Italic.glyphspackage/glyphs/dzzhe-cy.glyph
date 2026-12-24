@@ -128,18 +128,18 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(640,264,l),
-(645,289,l),
+(627,264,l),
+(632,289,l),
 (415,289,l),
 (410,264,l)
 );
 },
 {
-pos = (532,0);
+pos = (527,0);
 ref = "ka-cy";
 }
 );
-width = 996;
+width = 991;
 },
 {
 anchors = (
@@ -697,11 +697,11 @@ width = 784;
 anchors = (
 {
 name = bottom;
-pos = (483,0);
+pos = (485,0);
 },
 {
 name = top;
-pos = (601,553);
+pos = (596,553);
 }
 );
 background = {
@@ -818,18 +818,18 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(626,215,l),
-(654,351,l),
+(618,215,l),
+(646,351,l),
 (468,351,l),
 (439,215,l)
 );
 },
 {
-pos = (571,0);
+pos = (549,0);
 ref = "ka-cy";
 }
 );
-width = 1053;
+width = 1031;
 }
 );
 metricRight = "ka-cy";
